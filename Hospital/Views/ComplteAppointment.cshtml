@@ -1,0 +1,20 @@
+﻿@model Hospital.Models.Doctor
+@{
+    ViewData["Title"] = "Complete Appointment";
+}
+
+<div class="complete-appointment-container">
+    <h2>Appointment with @Model.Name</h2>
+    <img src="~/images/@Model.ImageFileName" alt="@Model.Name" />
+    <p>Specialty: @Model.Specialty</p>
+
+    <form>
+        <label for="date">Choose Date:</label>
+        <input type="date" id="date" name="date" required />
+
+        <label for="time">Choose Time:</label>
+        <input type="time" id="time" name="time" required />
+
+        <button type="submit" class="book-btn">Confirm Appointment</button>
+    </form>
+</div>

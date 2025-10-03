@@ -1,0 +1,92 @@
+.welcome-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fdfdfd;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', sans-serif;
+    color: #2c3e50;
+    text-align: center;
+}
+
+    .welcome-container h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        color: #2980b9;
+    }
+
+    .welcome-container h3 {
+        margin-top: 30px;
+        color: #34495e;
+    }
+
+    .welcome-container ul {
+        list-style-type: disc;
+        padding-left: 20px;
+        text-align: left;
+        display: inline-block;
+    }
+
+    .welcome-container p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+.doctor-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.appointment-button {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.btn-book {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #3498db;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+    .btn-book:hover {
+        background-color: #2980b9;
+    }
+.filter-form {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+    .filter-form input {
+        padding: 8px;
+        margin: 5px;
+        width: 200px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    .filter-form button {
+        padding: 8px 16px;
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+.doctors-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+    .doctors-table th, .doctors-table td {
+        padding: 12px;
+        border: 1px solid #ddd;
+        text-align: center;
+    }

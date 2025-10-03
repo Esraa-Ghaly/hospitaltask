@@ -1,0 +1,34 @@
+﻿@model Hospital.ViewModels.AppointmentViewModel
+
+<h2>Complete Appointment with Dr. @Model.DoctorName</h2>
+
+<form method="post" asp-action="ConfirmBooking">
+    <input type="hidden" name="DoctorId" value="@Model.DoctorId" />
+
+    <label>Name:</label>
+    <input type="text" name="PatientName" required />
+
+    <label>Email:</label>
+    <input type="email" name="Email" required />
+
+    <label>Phone Number:</label>
+    <input type="tel" name="PhoneNumber" required />
+
+    <label>Select Date:</label>
+    <select name="AppointmentDate" required>
+        @foreach (var date in Model.AvailableDates)
+        {
+            <option value="@date.ToString("yyyy-MM-dd")">@date.ToString("dddd, dd MMMM")</option>
+        }
+    </select>
+
+    <label>Select Time:</label>
+    <select name="AppointmentTime" required>
+        @foreach (var time in Model.AvailableTimes)
+        {
+            <option value="@time">@time</option>
+        }
+    </select>
+
+    <button type="submit">Complete Appointment</button>
+</form>
